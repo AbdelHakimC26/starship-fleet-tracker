@@ -103,18 +103,18 @@ later, put them on a schedule.
 
 ## Web app
 
+The screens are being rebuilt from the final (v3) design. The first-draft (v1) screens were
+removed on 30 Nov 2026; what's left is the data layer the new screens build on:
+
 ```
 web/src/
-  app/         router, the shell (top bar on desktop, tab bar on phones)
+  app/         router: a placeholder until the v3 shell (tab bar: Fleet, Flights, Calls, Map, You)
   api/         types mirroring the backend schemas, a fetch client, one hook per read
   domain/      labels, lanes, the stack meter rules, date formatting
-  design/      tokens.css (every colour, font and size) and global styles
-  components/  StatusPill, StackMeter, VehicleCard, Timeline, ForecastBand, ...
-  features/    one folder per page: fleet, vehicle, flights, starbase, admin
 ```
 
 Data fetching goes through TanStack Query (caching, loading and error states). Styling
-is plain CSS modules on top of the design tokens, so there's no styling framework to learn.
+will be plain CSS modules on top of design tokens, so there's no styling framework to learn.
 
 ## Decisions, and when to revisit them
 
