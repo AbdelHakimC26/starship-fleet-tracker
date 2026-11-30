@@ -3,7 +3,8 @@
 > Every Super Heavy booster and Starship by serial number: where it is, what it has done,
 > how we know, and when the next flight will most likely launch.
 
-**Status:** early development. A web app now, an Android app later. Not on Google Play yet.
+**Status:** early development. The backend runs; the screens are being rebuilt from the
+final (v3) design, for the web first and then Android. Not on Google Play yet.
 
 Launch trackers answer "what launches next?". This one follows the **hardware**: each
 vehicle's life from first sighting through cryo tests, static fires and flight to its fate.
@@ -19,10 +20,6 @@ Three ideas set it apart:
 
 Architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
 Data model: [docs/DATA_MODEL.md](docs/DATA_MODEL.md) · Plan: [docs/ROADMAP.md](docs/ROADMAP.md)
-
-![The framework running on a phone: fleet board, a vehicle's life story, the site map](docs/screenshots/phone-screens.png)
-
-![The fleet board on desktop](docs/screenshots/fleet-desktop.png)
 
 ## Stack
 
@@ -59,7 +56,8 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173. Vite forwards `/api` to the backend.
+Open http://localhost:5173. Vite forwards `/api` to the backend. Until the v3 screens are
+built, the page is a placeholder.
 
 ## Tests
 
@@ -76,7 +74,7 @@ The 11 "xfailed" tests are deliberate: see below.
 
 ## What's built, and what's yours
 
-The framework is in place: data model, lifecycle, API, web app shell and pages, tests, CI.
+The framework is in place: data model, lifecycle, API, the web app's data layer, tests, CI.
 The parts that make the app *this* app are marked `TODO(you)` and come with tests that
 describe exactly what they should do:
 
@@ -88,7 +86,7 @@ describe exactly what they should do:
 | `backend/app/domain/forecaster/backtest.py` | measure the model honestly |
 | `backend/app/ingest/collectors/*.py` | collect closures, airspace and maritime notices, NET dates |
 | `backend/app/domain/lifecycle.py` | more data-quality warnings |
-| `web/src/features/admin/AdminPage.tsx` | the event entry form |
+| `web/src/` | every screen, built from the v3 design, and the event entry form |
 
 `tests/test_scoring_kata.py` and `tests/test_forecaster_kata.py` are katas: their tests
 report `xfail` while the code isn't written. When one reports `XPASS`, delete its `@todo`
@@ -108,7 +106,7 @@ backend/
     seed/       development data (every entry cites a source)
   tests/
 web/
-  src/          app shell, API client, design tokens, components, pages
+  src/          API client and data helpers; the v3 screens go here
 docs/           architecture, data model, roadmap, mockups
 ```
 
@@ -124,9 +122,11 @@ and the Spaceflight News API) once the collectors are running. Thank you to them
 ## How I built this
 
 The first commit is a framework scaffolded with Claude, an AI assistant, from my design
-mockups and plan: the data model, API, web app shell, tests and CI. Everything after that
-commit is my own work: the forecaster, the collectors, the screens and the Android app.
-The commit history shows how it grew.
+mockups and plan: the data model, API, web app shell, tests and CI. Claude also made the
+two clean-up commits right after it: moving the project to the repository root, and
+removing the first-draft (v1) screens. Everything after that is my own work: the
+forecaster, the collectors, the screens and the Android app. The commit history shows how
+it grew.
 
 ## Licence
 
