@@ -1,0 +1,16 @@
+# Keep line endings LF in the repository, so Windows, macOS and CI agree.
+* text=auto eol=lf
+
+# Binary files: never touch their line endings.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.zip binary
+*.db binary
+*.jks binary
+*.keystore binary

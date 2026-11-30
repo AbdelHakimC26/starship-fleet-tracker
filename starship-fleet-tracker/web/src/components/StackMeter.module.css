@@ -1,0 +1,43 @@
+.meter {
+  --w: 14px;
+  --h: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: none;
+}
+
+.meter[data-size="l"] {
+  --w: 30px;
+  --h: 13px;
+  gap: 5px;
+}
+
+.ring {
+  width: var(--w);
+  height: var(--h);
+  border-radius: 2px;
+  background: var(--steel);
+}
+
+.ring[data-state="empty"] {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--line-strong);
+}
+
+.ring[data-state="now"] {
+  background: var(--hot);
+  box-shadow: 0 0 10px rgb(255 107 26 / 55%);
+}
+
+.ring[data-state="good"] {
+  background: var(--good);
+}
+
+.ring[data-state="bad"] {
+  background: var(--bad);
+}
+
+.ring[data-state="spent"] {
+  background: var(--text-3);
+}

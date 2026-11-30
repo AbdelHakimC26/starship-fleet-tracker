@@ -1,0 +1,61 @@
+/*
+ * Design tokens: every colour, font and size the app uses, in one place.
+ * The look: "night shift at the build site". Graphite and stainless steel, with one
+ * strong accent, methalox orange, kept for whatever is live right now.
+ */
+:root {
+  color-scheme: dark;
+
+  /* surfaces, darkest to lightest */
+  --bg: #0b0d10;
+  --surface: #12161b;
+  --surface-2: #181d24;
+  --surface-3: #1f252e;
+  --line: #242b34;
+  --line-strong: #344050;
+
+  /* text */
+  --text: #e8ecef;
+  --text-2: #a3adb8;
+  --text-3: #808b96; /* the dimmest grey that still passes 4.5:1 on every surface */
+
+  /* meaning */
+  --steel: #b9c3cc; /* hardware, neutral facts */
+  --hot: #ff6b1a; /* static fires, launches, "now": the one accent */
+  --hot-soft: rgb(255 107 26 / 14%);
+  --cryo: #7cc8f2; /* cryo tests, testing */
+  --cryo-soft: rgb(124 200 242 / 14%);
+  --good: #5fd08a; /* caught, recovered */
+  --good-soft: rgb(95 208 138 / 14%);
+  --bad: #ff4d5e; /* lost */
+  --bad-soft: rgb(255 77 94 / 14%);
+  --caution: #f2c14e; /* data warnings */
+
+  /* type */
+  --font-display: "Big Shoulders", "Arial Narrow", sans-serif;
+  --font-stencil: "Big Shoulders Stencil", var(--font-display);
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --text-xs: 12px;
+  --text-s: 14px;
+  --text-m: 16px;
+  --text-l: 20px;
+  --text-xl: 28px;
+  --text-hero: 96px;
+
+  /* spacing (4px grid) and shape */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --radius-s: 6px;
+  --radius-m: 10px;
+  --radius-l: 16px;
+
+  --nav-height: 64px;
+  --content-width: 1180px;
+}

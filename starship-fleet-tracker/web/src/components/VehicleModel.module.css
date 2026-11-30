@@ -1,0 +1,11 @@
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none; /* dragging turns the model instead of scrolling the page */
+  cursor: grab;
+}
+
+.canvas:active {
+  cursor: grabbing;
+}
