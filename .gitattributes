@@ -1,0 +1,16 @@
+# LF line endings everywhere, so Windows, Mac and CI don't fight over them
+* text=auto eol=lf
+
+# Binary files, leave their line endings alone
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.zip binary
+*.db binary
+*.jks binary
+*.keystore binary

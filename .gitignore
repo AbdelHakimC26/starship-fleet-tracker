@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+backend/*.db
+
+# Node
+node_modules/
+web/dist/
+
+# Editors and OS stuff
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+*service-account*.json
+
+# Android/Capacitor for later, signing keys and local config never go on GitHub
+*.jks
+*.keystore
+local.properties
+**/google-services.json
+
+# Local databases
+*.sqlite
+*.sqlite3

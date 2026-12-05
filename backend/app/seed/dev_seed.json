@@ -1,0 +1,120 @@
+{
+  "_comment": [
+    "Development data: a partial snapshot from late Nov 2026, just so the app isn't empty while I build it.",
+    "Every event has a source. Check each one against its sources again before publishing anything.",
+    "Times: launches have their real liftoff minute. Other flight events get a best guess for the time (it only decides the order) with precision 'day', so the app never shows more than we actually know.",
+    "Not in here yet: Flights 1-4, Flight 13 (the sources disagreed on its date when I made this), test campaigns (cryo tests, static fires) and some booster outcomes. Those vehicles show as 'flown' until the end of their flight gets recorded.",
+    "Map coordinates are for my own schematic site map, not GPS."
+  ],
+  "locations": [
+    {"code": "MASSEYS", "name": "Massey's test site", "site": "starbase", "kind": "test", "map_x": 160, "map_y": 330},
+    {"code": "MB1", "name": "Mega Bay 1", "site": "starbase", "kind": "production", "map_x": 420, "map_y": 230},
+    {"code": "MB2", "name": "Mega Bay 2", "site": "starbase", "kind": "production", "map_x": 545, "map_y": 230},
+    {"code": "GARDEN", "name": "Rocket Garden", "site": "starbase", "kind": "storage", "map_x": 500, "map_y": 400},
+    {"code": "PAD1", "name": "Pad 1 (OLP-1)", "site": "starbase", "kind": "launch", "map_x": 800, "map_y": 200},
+    {"code": "PAD2", "name": "Pad 2 (OLP-2)", "site": "starbase", "kind": "launch", "map_x": 850, "map_y": 400},
+    {"code": "LC39A", "name": "LC-39A, Kennedy Space Center", "site": "florida", "kind": "launch", "map_x": null, "map_y": null}
+  ],
+  "sources": {
+    "keeptrack": {
+      "url": "https://keeptrack.space/deep-dive/starship-launch-tracker",
+      "kind": "database", "publisher": "KeepTrack", "title": "Starship launch tracker"
+    },
+    "globalsecurity": {
+      "url": "https://www.globalsecurity.org/space/systems/space-x-starship.htm",
+      "kind": "article", "publisher": "GlobalSecurity.org", "title": "SpaceX Starship"
+    },
+    "sln_b16": {
+      "url": "https://spacelaunchnow.me/vehicle/launcher/198",
+      "kind": "database", "publisher": "Space Launch Now", "title": "Starship - Booster 16"
+    },
+    "nsf_starship": {
+      "url": "https://www.nextspaceflight.com/starship/",
+      "kind": "database", "publisher": "Next Spaceflight", "title": "Starship"
+    },
+    "space_f15": {
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-15-chopsticks-double-catch-super-heavy-ship",
+      "kind": "article", "publisher": "Space.com", "title": "SpaceX launches Starship on ambitious 22-hour Flight 15 test, but aborts booster catch"
+    },
+    "nwn_f15": {
+      "url": "https://www.natureworldnews.com/articles/73881/20261117/half-double-catch-worked-starship-flight-15-brings-ship-home-orbit-first-time.htm",
+      "kind": "article", "publisher": "Nature World News", "title": "Half the double catch worked: Flight 15 brings a ship home from orbit"
+    },
+    "nse_f15": {
+      "url": "https://newspaceeconomy.ca/2026/11/14/starship-flight-15-starlink-deployment-booster-catch/",
+      "kind": "article", "publisher": "New Space Economy", "title": "Starship Flight 15 deploys 26 Starlink satellites after booster catch is aborted"
+    }
+  },
+  "vehicles": [
+    {"serial": "B12", "kind": "booster", "version": "V1", "aliases": ["Booster 12"]},
+    {"serial": "S30", "kind": "ship", "version": "V1", "aliases": ["Ship 30"]},
+    {"serial": "B13", "kind": "booster", "version": "V1", "aliases": ["Booster 13"]},
+    {"serial": "S31", "kind": "ship", "version": "V1", "aliases": ["Ship 31"]},
+    {"serial": "B14", "kind": "booster", "version": "V2", "aliases": ["Booster 14", "B14-2"]},
+    {"serial": "S33", "kind": "ship", "version": "V2", "aliases": ["Ship 33"]},
+    {"serial": "B15", "kind": "booster", "version": "V2", "aliases": ["Booster 15", "B15-2"]},
+    {"serial": "S34", "kind": "ship", "version": "V2", "aliases": ["Ship 34"]},
+    {"serial": "S35", "kind": "ship", "version": "V2", "aliases": ["Ship 35"]},
+    {"serial": "B16", "kind": "booster", "version": "V2", "aliases": ["Booster 16"]},
+    {"serial": "S37", "kind": "ship", "version": "V2", "aliases": ["Ship 37"]},
+    {"serial": "S38", "kind": "ship", "version": "V2", "aliases": ["Ship 38"]},
+    {"serial": "B19", "kind": "booster", "version": "V3", "aliases": ["Booster 19"]},
+    {"serial": "S39", "kind": "ship", "version": "V3", "aliases": ["Ship 39"]},
+    {"serial": "B21", "kind": "booster", "version": "V3", "aliases": ["Booster 21"]},
+    {"serial": "S41", "kind": "ship", "version": "V3", "aliases": ["Ship 41"]},
+    {"serial": "B22", "kind": "booster", "version": "V3", "aliases": ["Booster 22"]},
+    {"serial": "S42", "kind": "ship", "version": "V3", "aliases": ["Ship 42"]},
+    {"serial": "B23", "kind": "booster", "version": "V3", "aliases": ["Booster 23"]},
+    {"serial": "S43", "kind": "ship", "version": "V3", "aliases": ["Ship 43"]}
+  ],
+  "flights": [
+    {"number": 5, "booster": "B12", "ship": "S30", "pad": "PAD1"},
+    {"number": 6, "booster": "B13", "ship": "S31", "pad": "PAD1"},
+    {"number": 7, "booster": "B14", "ship": "S33", "pad": "PAD1", "notes": "First V2 flight."},
+    {"number": 8, "booster": "B15", "ship": "S34", "pad": "PAD1"},
+    {"number": 9, "booster": "B14", "ship": "S35", "pad": "PAD1", "notes": "First Super Heavy reflight (B14-2)."},
+    {"number": 10, "booster": "B16", "ship": "S37", "pad": "PAD1"},
+    {"number": 11, "booster": "B15", "ship": "S38", "pad": "PAD1", "notes": "B15 flies again. Last V2 flight and last flight from Pad 1."},
+    {"number": 12, "booster": "B19", "ship": "S39", "pad": "PAD2", "notes": "First V3 flight."},
+    {"number": 14, "booster": "B21", "ship": "S41", "pad": "PAD2", "notes": "First orbital Starship flight."},
+    {"number": 15, "booster": "B22", "ship": "S42", "pad": "PAD2", "notes": "First attempt to catch both stages: the ship catch worked, the booster catch was aborted."},
+    {"number": 16, "booster": "B23", "ship": "S43", "pad": "LC39A", "notes": "Expected pairing, reported Nov 2026: set to be the first Starship launch from LC-39A in Florida. No date announced."}
+  ],
+  "events": [
+    {"type": "launch", "occurred_at": "2024-10-13T12:25:00Z", "precision": "minute", "vehicles": ["B12", "S30"], "location": "PAD1", "flight": 5, "outcome": "success", "summary": "Flight 5 lifts off from Pad 1", "sources": ["keeptrack", "globalsecurity"]},
+    {"type": "catch", "occurred_at": "2024-10-13T12:32:00Z", "precision": "day", "vehicles": ["B12"], "location": "PAD1", "flight": 5, "outcome": "success", "summary": "Caught by the tower: the first Super Heavy catch", "sources": ["keeptrack", "globalsecurity"]},
+    {"type": "splashdown", "occurred_at": "2024-10-13T13:30:00Z", "precision": "day", "vehicles": ["S30"], "flight": 5, "outcome": "success", "summary": "Lands on target in the Indian Ocean", "sources": ["keeptrack"]},
+
+    {"type": "launch", "occurred_at": "2024-11-19T22:00:00Z", "precision": "minute", "vehicles": ["B13", "S31"], "location": "PAD1", "flight": 6, "outcome": "success", "summary": "Flight 6 lifts off from Pad 1", "sources": ["keeptrack", "globalsecurity"]},
+    {"type": "splashdown", "occurred_at": "2024-11-19T22:07:00Z", "precision": "day", "vehicles": ["B13"], "flight": 6, "outcome": "partial", "summary": "Catch called off; splashes down in the Gulf", "sources": ["keeptrack", "globalsecurity"]},
+    {"type": "splashdown", "occurred_at": "2024-11-19T23:05:00Z", "precision": "day", "vehicles": ["S31"], "flight": 6, "outcome": "success", "summary": "Relights a Raptor in space, then splashes down in the Indian Ocean", "sources": ["keeptrack", "globalsecurity"]},
+
+    {"type": "launch", "occurred_at": "2025-01-16T22:37:00Z", "precision": "minute", "vehicles": ["B14", "S33"], "location": "PAD1", "flight": 7, "outcome": "success", "summary": "Flight 7 lifts off: the first V2 ship", "sources": ["keeptrack", "globalsecurity"]},
+    {"type": "catch", "occurred_at": "2025-01-16T22:44:00Z", "precision": "day", "vehicles": ["B14"], "location": "PAD1", "flight": 7, "outcome": "success", "summary": "Caught by the tower, the second catch", "sources": ["keeptrack", "globalsecurity"]},
+    {"type": "lost", "occurred_at": "2025-01-16T22:46:00Z", "precision": "day", "vehicles": ["S33"], "flight": 7, "outcome": "failure", "summary": "Lost during ascent; debris falls over the Caribbean", "sources": ["keeptrack"]},
+
+    {"type": "launch", "occurred_at": "2025-03-06T23:30:00Z", "precision": "minute", "vehicles": ["B15", "S34"], "location": "PAD1", "flight": 8, "outcome": "success", "summary": "Flight 8 lifts off from Pad 1", "sources": ["keeptrack"]},
+    {"type": "catch", "occurred_at": "2025-03-06T23:37:00Z", "precision": "day", "vehicles": ["B15"], "location": "PAD1", "flight": 8, "outcome": "success", "summary": "Caught by the tower, the third catch", "sources": ["keeptrack", "globalsecurity"]},
+    {"type": "lost", "occurred_at": "2025-03-06T23:40:00Z", "precision": "day", "vehicles": ["S34"], "flight": 8, "outcome": "failure", "summary": "Lost on ascent", "sources": ["keeptrack"]},
+
+    {"type": "launch", "occurred_at": "2025-05-27T23:36:00Z", "precision": "minute", "vehicles": ["B14", "S35"], "location": "PAD1", "flight": 9, "outcome": "success", "summary": "Flight 9: B14 becomes the first Super Heavy to fly twice", "sources": ["keeptrack"]},
+    {"type": "lost", "occurred_at": "2025-05-28T00:22:00Z", "precision": "day", "vehicles": ["S35"], "flight": 9, "outcome": "failure", "summary": "Reaches engine cutoff, then is lost on re-entry", "sources": ["keeptrack", "nsf_starship"]},
+
+    {"type": "launch", "occurred_at": "2025-08-26T23:30:00Z", "precision": "minute", "vehicles": ["B16", "S37"], "location": "PAD1", "flight": 10, "outcome": "success", "summary": "Flight 10 lifts off from Pad 1", "sources": ["keeptrack", "sln_b16"]},
+    {"type": "splashdown", "occurred_at": "2025-08-26T23:37:00Z", "precision": "day", "vehicles": ["B16"], "flight": 10, "outcome": "success", "summary": "Soft splashdown in the Gulf after landing-burn tests", "sources": ["sln_b16", "globalsecurity"]},
+    {"type": "splashdown", "occurred_at": "2025-08-27T00:36:00Z", "precision": "day", "vehicles": ["S37"], "flight": 10, "outcome": "success", "summary": "Deploys eight Starlink simulators and lands on target", "sources": ["keeptrack"]},
+
+    {"type": "launch", "occurred_at": "2025-10-13T23:23:00Z", "precision": "minute", "vehicles": ["B15", "S38"], "location": "PAD1", "flight": 11, "outcome": "success", "summary": "Flight 11: B15 flies again on the last V2 flight", "sources": ["keeptrack"]},
+    {"type": "splashdown", "occurred_at": "2025-10-14T00:29:00Z", "precision": "day", "vehicles": ["S38"], "flight": 11, "outcome": "success", "summary": "Lands on target in the Indian Ocean", "sources": ["keeptrack"]},
+
+    {"type": "launch", "occurred_at": "2026-05-22T12:00:00Z", "precision": "day", "vehicles": ["B19", "S39"], "location": "PAD2", "flight": 12, "outcome": "success", "summary": "Flight 12: the first V3 flight, and the first from Pad 2", "sources": ["keeptrack"]},
+
+    {"type": "launch", "occurred_at": "2026-09-28T12:48:59Z", "precision": "second", "vehicles": ["B21", "S41"], "location": "PAD2", "flight": 14, "outcome": "success", "summary": "Flight 14: the first orbital Starship flight", "sources": ["keeptrack"]},
+    {"type": "splashdown", "occurred_at": "2026-09-28T12:56:00Z", "precision": "day", "vehicles": ["B21"], "flight": 14, "outcome": "success", "summary": "Controlled splashdown in the Gulf; no catch attempted", "sources": ["keeptrack"]},
+    {"type": "splashdown", "occurred_at": "2026-09-28T15:50:00Z", "precision": "day", "vehicles": ["S41"], "flight": 14, "outcome": "partial", "summary": "Releases 26 Starlink V3 satellites; an early engine shutdown cuts the mission short and it comes down in the North Pacific", "sources": ["keeptrack"]},
+
+    {"type": "launch", "occurred_at": "2026-11-13T22:47:00Z", "precision": "minute", "vehicles": ["B22", "S42"], "location": "PAD2", "flight": 15, "outcome": "success", "summary": "Flight 15 lifts off from Pad 2, aiming to catch both stages", "sources": ["nwn_f15", "space_f15"]},
+    {"type": "lost", "occurred_at": "2026-11-13T22:53:00Z", "precision": "day", "vehicles": ["B22"], "flight": 15, "outcome": "failure", "summary": "Catch aborted; diverted offshore and destroyed over the Gulf", "sources": ["nse_f15", "space_f15"]},
+    {"type": "catch", "occurred_at": "2026-11-14T21:20:00Z", "precision": "minute", "vehicles": ["S42"], "flight": 15, "outcome": "success", "summary": "Caught by the tower after 14 orbits: the first Starship upper stage ever caught", "sources": ["nwn_f15"]}
+  ]
+}

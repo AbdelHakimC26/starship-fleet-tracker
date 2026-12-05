@@ -1,0 +1,5 @@
+fastapi>=0.165.0,<1
+uvicorn[standard]>=0.54.0
+sqlalchemy>=2.1.9,<3
+pydantic>=2.14.4,<3
+httpx>=0.29.0          # for the collectors, FastAPI's TestClient uses it too
